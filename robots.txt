@@ -1,0 +1,10 @@
+# LLM information: https://deepbluemath.github.io/llms.txt
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://deepbluemath.github.io/sitemap.xml

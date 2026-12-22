@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单元 07　三角函数的概念与解三角形・简体术语稿 ｜ DeepBlueMath</title>
+<meta name="description" content="三角函数的概念与解三角形的数学文字稿、画面补充与术语说明。">
+<link rel="stylesheet" href="assets/style.css">
+<meta name="robots" content="index,follow">
+<link rel="describedby" type="text/markdown" href="llms.txt">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<link rel="canonical" href="https://deepbluemath.github.io/unit-07-zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://deepbluemath.github.io/unit-07.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://deepbluemath.github.io/unit-07-zh.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://deepbluemath.github.io/unit-07-zh.html", "inLanguage": "zh-Hans", "publisher": {"@type": "Organization", "name": "DeepBlueMath"}, "usageInfo": "https://deepbluemath.github.io/llms.txt", "hasPart": [{"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0701", "headline": "锐角三角函数", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0701.txt"}}, {"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0702", "headline": "任意角", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0702.txt"}}, {"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0703", "headline": "任意角的三角函数", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0703.txt"}}, {"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0704", "headline": "同角三角函数的基本关系", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0704.txt"}}, {"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0705", "headline": "三角函数的诱导公式", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0705.txt"}}, {"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0706", "headline": "直角坐标与极坐标的互化", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0706.txt"}}, {"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0707", "headline": "三角形的面积公式", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0707.txt"}}, {"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0708", "headline": "正弦定理", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0708.txt"}}, {"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0709", "headline": "余弦定理", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0709.txt"}}, {"@type": "Article", "url": "https://deepbluemath.github.io/unit-07-zh.html#v0710", "headline": "海伦公式（海伦–秦九韶公式）", "inLanguage": "zh-Hans", "encoding": {"@type": "MediaObject", "encodingFormat": "text/plain", "contentUrl": "https://deepbluemath.github.io/transcripts/zh-Hans/0710.txt"}}]}</script>
+</head>
+<body><main class="wrap narrow reading" id="main"><a href="data.html#zh-Hans">文字稿索引</a>
+
+<h1>单元 07　三角函数的概念与解三角形</h1>
+
+<article class="speech" id="v0701">
+<h2><a href="transcripts/zh-Hans/0701.txt" type="text/plain">0701　锐角三角函数</a></h2>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>地面从左到右依次为 A、C、D、F。短杆从 C 直立到 B，建筑物从 F 直立到 E，影子分别延伸到 A、D。光线方向相同，AB 和 DE 平行，因此 △ABC 与 △DEF 相似。高度除以影长相等，BC/AC＝EF/DF，故 EF＝(BC/AC)×DF。
+看左下角 A，右下角 C 为直角，B 在 C 上方。对边 BC＝a，邻边 AC＝b，斜边 AB＝c。图上的字母笔顺先碰分母再碰分子，s 是 c 到 a，c 是 c 到 b，t 是 b 到 a。代入 a＝4、b＝3、c＝5，得到 sin A＝4/5、cos A＝3/5、tan A＝4/3。
+把原来的角 A 记作 θ。右图改看另一个锐角 90°−θ，也就是 90°−A，斜边仍是 5，对边变成 3，邻边变成 4，所以正弦和余弦的数值互换。另由 4²＋3²＝5² 得 (4/5)²＋(3/5)²＝1。sin²A 表示 (sin A)²。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$\frac{BC}{AC}=\frac{EF}{DF},\quad EF=\frac{BC}{AC}\cdot DF$
+$\sin A=\frac{4}{5},\quad \cos A=\frac{3}{5},\quad \tan A=\frac{4}{3}$
+$\sin^2\theta+\cos^2\theta=1,\quad \sin(90^\circ-\theta)=\cos\theta,\quad \cos(90^\circ-\theta)=\sin\theta$</p></section>
+<h3 id="text0701">简体术语稿</h3>
+<div data-part="text"><p>锐角三角函数。那我们举个例子，古代要丈量建筑物高度 EF 的长度的时候，可以利用比较短的 BC 这一段，以及地面上的阴影 AC 的长度，还有 DF 的长度。通过左三角形跟右三角形相似的关系，那我们就可以利用比例，移项整理，推得 EF 线段的长度，会等于 (BC/AC)×DF。那这样推导的关系，为了方便彼此沟通，我们就定义在直角三角形 ABC 中，固定角 C 是 90 度。角 A 的对边是小 a，角 B 的对边是小 b，角 C 的对边是小 c。那对于 sin A 来说，它的定义就是 a/c，斜边分之对边，念作正弦。cos A 的定义是 b/c，斜边分之邻边，念作余弦。tan A 的定义是 a/b，邻边分之对边，念作正切。那在记法上呢，我们可以利用首字母 s、c、t 的手写体，先碰到的当分母。sin A 就是 a/c；cos A 先碰到的当分母就是 b/c；tan A 先碰到的当分母，就是 a/b。举个例子，如果今天是边长为 4 跟 3 跟 5 的直角三角形，角 A 的对边是 4，斜边是 5，邻边是 3。那么 sin A 呢就会是 5 分之 4，cos A 呢就会是 5 分之 3，tan A 呢就会是 3 分之 4。那我们可以观察 tan A 的 3 分之 4，如果分子分母同除以 5，它就可以被很简洁地化简成 sin A 除以 cos A。再来第二个，也可以观察勾股定理的关系，4 的平方加 3 的平方，会等于 5 的平方。那么我们如果把两边同除以 5 的平方，可以得到 (4/5)²＋(3/5)²＝1，也就是 sin A 的平方，再加 cos A 的平方会等于 1。那习惯上呢，为了避免误读成为角度数字的平方，平方会把它记在 sin 的右上方，以及 cos 的右上方，还有 tan 的右上方。把角 A 记作 θ，再看另一个锐角，也就是 90 度减 θ，θ 的余角。那我们可以观察 sin(90 度减 θ)，就是 5 分之 3，斜边分之对边，会等于刚刚的 cos θ；cos(90 度减 θ) 会是 5 分之 4，斜边分之邻边，那也就是刚刚的 sin θ。那一般而言呢，依此类推，tan θ 可以写成 sin θ 除以 cos θ，我们把它称为商的关系；sin²θ＋cos²θ＝1，这个我们把它称为平方关系；那 sin(90 度减 θ) 会等于 cos θ，cos(90 度减 θ) 会等于 sin θ，我们把它称为余角关系。</p></div>
+</article>
+
+<article class="speech" id="v0702">
+<h2><a href="transcripts/zh-Hans/0702.txt" type="text/plain">0702　任意角</a></h2>
+<section data-part="term_note"><h3>术语与记号</h3>
+<p>终边相同的角相差 360° 的整数倍。原课在最后用“象限角”专指终边落在坐标轴上的情形。按终边位置区分，90° 是轴线角，不属于第一至第四象限中的任何一个。</p></section>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>O 是原点，始边 OA 水平向右。终边 OB 朝右上，与 OA 夹 60°。从 OA 逆时针走短弧得到 60°，顺时针走长弧经过 −90°、−180°、−270°，最后到 −300°。两条路终点方向一致，转过的角相差一整圈。再逆时针多绕一圈可得 420°。所有终边相同的角写成 60°＋360°k，k 为整数。
+固定始边在 x 轴正向，60° 的终边在第一象限内。最后一张图将终边转到 y 轴正向形成 90°，此时终边恰在坐标轴上，不属于任何一个象限。本片在这里使用“象限角”一词，指的是终边在坐标轴上的角（轴线角）。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$60^\circ+360^\circ k,\quad k\in\mathbb{Z}$
+$\theta=90^\circ,\quad x=0,\quad y&gt;0$</p></section>
+<h3 id="text0702">简体术语稿</h3>
+<div data-part="text"><p>任意角。把一条射线绕其端点旋转，就能形成一个角。起始位置的射线叫作始边，终止位置的射线叫作终边。举个例子，始边就是射线 OA。那如果今天是往上转，一开始是往上旋转，就是逆时针旋转的话，会得到一个正角。那像画面上呢，就是一个 60 度的正角，终边呢就是射线 OB。那另一种观点，从图中的始边开始向下旋转，也就是顺时针旋转的话，会得到一个负角。那这样旋转的过程呢，就会从负 90 度、负 180 度、负 270 度，一直到负 300 度。所以观察可以知道，正角与负角呢，以这张图来说，相差了一圈。换句话说呢，就是 60 度减掉负 300 度，会等于 360 度，相差了 360 度。这两个角的始边相同，终边也相同。原课称它们为“同界角”，这里说的是终边相同的角。那我们这种任意角的定义方式呢，角的度数可以大于 360°，也可以小于 −360°。举个例子，刚刚的 60 度，也可以逆时针旋转，旋转一圈之后，到 360 度之后，再转 60 度，也就是来到 420 度。所以与 60 度角终边相同的角，从这样的定义方式可以知道，会有无限多个。彼此呢就是差 360 度的整数倍的关系。换句话说呢，就是多转一圈、少转一圈、多转两圈、少转两圈，依此类推这样的差别。那接着如果我们给定坐标的话，配合习惯，我们统一将始边固定在 x 轴正向上，始边是固定的。那当我们把始边射线 OA 放在 x 轴正向上，随着终边，也就是射线 OB，旋转方向，逆时针为正角，顺时针为负角，那我们就可以定义出标准位置角。这边的标准位置可以简单地把它理解为：固定始边，把射线 OA 固定在 x 轴正向上的意思。那当终边落在第一象限，举个例子 60 度，就称为第一象限角。同样的道理，当终边分别落在第二、第三以及第四象限，就称为第二象限角、第三象限角、第四象限角。那如果终边刚好落在 x 轴或者 y 轴上，举个例子 90 度，终边刚好落在 y 轴正向上，这是轴线角，原课在这里称为“象限角”。</p></div>
+</article>
+
+<article class="speech" id="v0703">
+<h2><a href="transcripts/zh-Hans/0703.txt" type="text/plain">0703　任意角的三角函数</a></h2>
+<section data-part="term_note"><h3>术语与记号</h3>
+<p>本课中正切是纵坐标除以横坐标。当终边在 y 轴上时，横坐标为零，正切没有定义。</p></section>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>始边朝 x 轴正向，在 60° 终边取 OP＝2，从 P 向 x 轴作垂线，得到水平距离 1、竖直距离 √3，所以 P＝(1, √3)。一般角 θ 在终边取 P(x,y)≠O，令 r＝OP＝√(x²＋y²)&gt;0。由坐标求 sin θ＝y/r、cos θ＝x/r，当 x≠0 时 tan θ＝y/x。
+由第一至第四象限，(x,y) 的符号依次是 (＋,＋)、(−,＋)、(−,−)、(＋,−)。正弦看 y 的正负，余弦看 x，正切看 x 和 y 是否同号。终边在轴上则直接代入，例如 90° 取 P(0,1)，正弦为 1、余弦为 0，正切因分母为 0 而无定义。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$r=\sqrt{x^2+y^2}&gt;0,\quad \sin\theta=\frac{y}{r},\quad \cos\theta=\frac{x}{r},\quad \tan\theta=\frac{y}{x}\quad(x\ne0)$
+$\sin90^\circ=1,\quad \cos90^\circ=0$</p></section>
+<h3 id="text0703">简体术语稿</h3>
+<div data-part="text"><p>任意角的三角函数。当角度超越锐角的限制，原本的斜边、对边，以及邻边的定义方式，也需要跟着升级。在标准位置角中，始边会固定在 x 轴正向上，旋转的是终边。举个例子，60 度。那么终边呢，一开始往上，逆时针，是正角，转了 60 度。在原本锐角三角函数，sin 60 度的定义就是斜边分之对边，二分之根号 3；cos 60 度的定义是斜边分之邻边，二分之一；tan 60 度的定义呢是邻边分之对边，一分之根号 3，也就是根号 3。在终边上，取点 P，使 OP＝2，P 点的坐标为 (1,√3)。所以 sin 60 度的二分之根号 3，也就是 点 P 的纵坐标除以 OP 的长度；cos 60 度的二分之一，也就是 点 P 的横坐标除以 OP 的长度；tan 60 度的一分之根号 3，也就是 点 P 的纵坐标除以横坐标。由此可知，通过在终边上选一点 P，P 不与原点重合，那么锐角三角函数就可以表示为：sin θ 等于 点 P 的纵坐标除以 OP 的长度，cos θ 等于 点 P 的横坐标除以 OP 的长度，当 x≠0 时 tan θ＝y/x。这样的定义方式可以兼容锐角，而且能够扩展到任意角。令 r 是 OP 线段长，P 点是 (x, y)。第一象限、第二象限、第三象限、第四象限，都有对应的 r、x 坐标跟 y 坐标。sin θ 的定义就是 r 分之 y 坐标，cos θ 的定义就是 r 分之 x 坐标，当 x≠0 时 tan θ＝y/x。那其中 r 为 OP 线段长，一定是正的（r ＞ 0）；x、y 为坐标，正负呢就看象限而定。因此我们可以观察，第一象限是正正，第二象限负正，第三象限负负，第四象限正负。所以 sin θ，r 分之 y，第一象限跟第二象限会是正的，三四象限会是负的。同样的道理，cos θ，r 分之 x，第一象限第四象限会是正的，第二象限第三象限会是负的。tan θ，x 分之 y，第一象限跟第三象限会是正的，第二象限跟第四象限会是负的。举个例子，θ 如果是 90 度的话，终边会停在 y 轴正向上。我们可以取 r 是 1，P 点坐标呢，x 坐标就是 0，y 坐标就是 1。所以依照定义，sin 90 度的定义是 r 分之 y 坐标，1 分之 1，也就是 1；cos 90 度的定义是 r 分之 x 坐标，1 分之 0，也就是 0；计算 tan 90° 会出现 1/0，那因为分母不可以是 0，所以 tan 90 度，我们没有定义。那其余终边落在坐标轴上的情形就是依此类推。</p></div>
+</article>
+
+<article class="speech" id="v0704">
+<h2><a href="transcripts/zh-Hans/0704.txt" type="text/plain">0704　同角三角函数的基本关系</a></h2>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>120° 的终边从原点朝左上，与 x 轴负向夹 60°。取半径 2 时 P₁＝(−1, √3)，半径 4 时 P₂＝(−2, 2√3)。半径与两个坐标一起加倍，所以两点算出的正弦、余弦、正切依次都是 √3/2、−1/2、−√3。
+当 x≠0 时，(y/r)/(x/r)＝y/x，得到 tan θ＝sin θ/cos θ。由 x²＋y²＝r² 得 sin²θ＋cos²θ＝1。最后把 P(a,b) 对直线 y＝x 作轴对称变换，得到 P′(b,a)，半径保持不变。若 a&lt;0、b&gt;0，P 在第二象限、P′ 在第四象限。交换坐标就得到 sin(90°−θ)＝cos θ 和 cos(90°−θ)＝sin θ。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$\sin120^\circ=\frac{\sqrt{3}}{2},\quad \cos120^\circ=-\frac{1}{2},\quad \tan120^\circ=-\sqrt{3}$
+$\tan\theta=\frac{\sin\theta}{\cos\theta}\quad(\cos\theta\ne0),\quad \sin^2\theta+\cos^2\theta=1,\quad \sin(90^\circ-\theta)=\cos\theta$</p></section>
+<h3 id="text0704">简体术语稿</h3>
+<div data-part="text"><p>同角三角函数的基本关系。在任意角的三角函数中，我们沿用锐角三角函数的定义，在终边上取一点 P，P 不与原点重合，利用 r 等于 OP 线段长，以 P 点的 x 坐标跟 y 坐标定义出 sin θ 是 r 分之 y，cos θ 是 r 分之 x，当 x≠0 时 tan θ＝y/x。那其中 r 呢是 OP 线段长，它一定是正的；x 坐标跟 y 坐标呢则视象限而定。举个例子，θ 如果是 120 度的话，终边会落在第二象限。那我们可以取 OP 线段长是 2，利用参考角 60° 及 30°、60°、90° 直角三角形的边长比，可以知道 P 点的坐标会是向左一格、向上根号 3，也就是 (-1, √3)。那如果我们取 OP 线段长是 4 的话，这个等比例放大缩小，所以 P 点的 x 坐标会是 -2，y 坐标会是 2 倍根号 3。那无论我们长度取的是 2 或者是 4，依照任意角的定义，sin θ 是 r 分之 y，会是 2 分之根号 3，也会是 4 分之 2 倍根号 3，比值相同。同样，cos θ 和 tan θ 的值也各自保持不变。因此我们 P 点呢是在终边上任取一点，只要不要是原点就好了；那原则上我们会取的是边长呢是比较好算的数字。接着我们检查锐角三角函数三个重要关系，在任意角的三角函数下是否会成立。第一个，商的关系。当 x≠0 时，tan θ 可以写成 y/x。如果我们把分子分母同除以 r 的话，分母是 r 分之 x，分子是 r 分之 y，那也就是 cos θ 分之 sin θ，商的关系依然成立。第二个，平方关系。sin θ 的平方加 cos θ 平方，依照任意角的定义，(y/r)²＋(x/r)²＝(x²＋y²)/r²＝r²/r²，也是 1，所以平方关系依然成立。接着我们看余角关系。sin(90° - θ)，θ 我们可以分类讨论。当 θ 是锐角的时候，在锐角三角函数，余角关系本来就成立。那接着我们看 θ 在第二象限的状况：当 θ 在第二象限的时候，角度为 90° - θ，终边会落在第四象限。原本 P 点的坐标 (a, b)，观察图形 P' 可以知道，它的坐标会变成 (b, a)。所以 sin(90° - θ) 依照任意角的定义是 r 分之 P' 的 y 坐标，也就是 r 分之 a，也就是 cos θ。同样的道理我们可以检验 θ 是第三象限角、第四象限角以及终边落在坐标轴上的情形，这个结论都是成立的。换句话说，sin(90° - θ) 会等于 cos θ，cos(90° - θ) 会等于 sin θ，余角关系对任意角 θ 都是成立的。</p></div>
+</article>
+
+<article class="speech" id="v0705">
+<h2><a href="transcripts/zh-Hans/0705.txt" type="text/plain">0705　三角函数的诱导公式</a></h2>
+<section data-part="term_note"><h3>术语与记号</h3>
+<p>口诀也常表述为“奇变偶不变，符号看象限”。奇偶指 90° 的倍数，正负按原函数在相应象限的符号确定。</p></section>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>在同一个以 O 为圆心的圆上，θ 的终边通过 P(a,b)。180°−θ 对应 P′(−a,b)，两点关于 y 轴对称。y 不变、x 变号，所以正弦不变，余弦变号，正切在有定义时也变号。180°＋θ 则对应 (−a,−b)，两个坐标都变号，故正弦、余弦都变号，正切在有定义时不变。
+90°＋θ 对应 (−b,a)，90°−θ 对应 (b,a)。和 270°±θ 的情况一样，两个坐标的绝对值交换，正弦值与余弦值的绝对值也随之互换，正负要看象限。“奇变偶不变”的奇偶是指 90° 前面的整数系数。
+以锐角作参考，第一象限三者都正，第二象限只有正弦为正，第三象限只有正切为正，第四象限只有余弦为正。例如 120°＝180°−60°＝90°＋30°，故 cos 120°＝−cos 60°＝−sin 30°＝−1/2。终边落在轴上时直接看坐标，x＝0 时正切无定义。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$\sin(180^\circ-\theta)=\sin\theta,\quad \cos(180^\circ-\theta)=-\cos\theta,\quad \tan(180^\circ-\theta)=-\tan\theta\quad(\cos\theta\ne0)$
+$\sin(90^\circ+\theta)=\cos\theta,\quad \cos(90^\circ+\theta)=-\sin\theta$
+$\cos120^\circ=-\cos60^\circ=-\sin30^\circ=-\frac{1}{2}$</p></section>
+<h3 id="text0705">简体术语稿</h3>
+<div data-part="text"><p>三角函数的诱导公式。延续余角关系，sin(90° − θ) 等于 cos θ，cos(90° − θ) 等于 sin θ。接着我们观察补角的状况，举个例子，sin(180° − θ)。我们可以先从第一象限角开始。角 180° − θ 的终边会落在第二象限。原本 P 点坐标是 (a, b)，观察 P' 会变成 (-a, b)。所以 sin(180° − θ)，依照任意角的定义是 r 分之 P' 的 y 坐标，也就是 r 分之 b，会等于 sin θ。同样的道理，cos(180° − θ) 会等于负的 cos θ，当 cos θ≠0 时，tan(180° − θ)＝−tan θ。那接着我们可以观察，如果 θ 是第二象限角的话，对于 180° − θ 来说，终边会落在第一象限。原本 P 点坐标是 (a, b)，观察 P' 可以知道坐标变成 (-a, b)，所以跟刚刚的结论是完全一样的。那一样的方式，我们可以再观察第三象限角、第四象限角以及终边落在坐标轴上的情形，上述关系在相应函数有定义时也成立。那我们可以细致地分析 180° ± θ 与 θ 终边的关系。如果原本 θ 的终边 P 点是 (a, b) 的话，180° ± θ，P' 的坐标是 (α, β)，α 会是 a 或 -a，β 会是 b 或 -b，仅正负号可能不同。所以我们从这样的讨论可以知道：sin(180° ± θ) 的绝对值会等于 sin θ 的绝对值；cos(180° ± θ) 的绝对值会等于 cos θ 的绝对值；如果终边不在 y 轴上，tan(180° ± θ) 的绝对值会等于 tan θ 的绝对值。因此我们可以直接利用 180° ± θ 所在的象限快速判断正负。那对于任意角 θ 皆成立，所以我们处理一般式的时候，可以用锐角状况来想是否需要乘负号，会比较快。那这样的想法可以以此类推到 90° ± θ 以及 270° ± θ 的状况。那 sin(90° ± θ) 的绝对值就会是 cos θ 的绝对值，sin(270° ± θ) 的绝对值也会是 cos θ 的绝对值；cos(90° ± θ) 的绝对值也会是 sin θ 的绝对值，cos(270° ± θ) 的绝对值也会是 sin θ 的绝对值。那仿照我们刚才的想法，以 90° ± θ、270° ± θ 所在的象限来判断正负号。举个例子，cos(90° + 30°) 是 cos 120°，第二象限 cos 是负的，所以它会等于负的 sin 30°。那以口诀来说呢，我们就可以用 90° 乘奇数，或者乘偶数，加减 θ 来分类。口诀是“奇变偶不变，符号看象限”。</p></div>
+</article>
+
+<article class="speech" id="v0706">
+<h2><a href="transcripts/zh-Hans/0706.txt" type="text/plain">0706　直角坐标与极坐标的互化</a></h2>
+<section data-part="term_note"><h3>术语与记号</h3>
+<p>本课的极径 r 取非负值，极角 θ 从极轴起算。原课用方括号 [r, θ] 表示极坐标。</p></section>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>从 O 向右 1 格再向上 1 格到 P(1,1)。同一点也可说在东北方，离 O 有 √2 格。图中水平向右的射线是极轴，从极轴逆时针转 45° 就指向 P。片中以方括号写极坐标 [√2, 45°]，距离在前，角度在后。
+第二例 [2, 30°] 表示沿 30° 的方向走 2 单位。水平分量为 2 cos 30°＝√3，竖直分量为 2 sin 30°＝1，故直角坐标为 (√3,1)。一般地 x＝r cos θ、y＝r sin θ。反过来 r＝√(x²＋y²)，方向由 x、y 的正负与比值判定。原点的距离为 0，没有唯一的方向。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$(1,1)\leftrightarrow[\sqrt{2},45^\circ]$
+$[2,30^\circ]\leftrightarrow(\sqrt{3},1),\quad x=r\cos\theta,\quad y=r\sin\theta,\quad r=\sqrt{x^2+y^2}$</p></section>
+<h3 id="text0706">简体术语稿</h3>
+<div data-part="text"><p>直角坐标与极坐标的转换。直角坐标是通过互相垂直的 x 轴与 y 轴，来描述 P 点相对于原点的位置。举个例子，P 点坐标是 (1, 1)，表示 P 点在原点右方一格，而且上方一格的位置。那除了直角坐标之外，生活中其实有更常见的描述方式，也可以把它形容成 P 点在原点的东北方，而且距离呢就是 OP 的长度，根号 2 的位置。那我们这样用长度与方位来描述的方式，就是极坐标的基本思想。换句话说，我们可以把原点固定住，向右的水平射线称为极轴，那原点呢也可以称为极点。那通过 OP 线段的长度 r，以及任意角 θ，就可以描述 P 点的极坐标。为了与直角坐标区分，极坐标我们会用方括号来表示，先写距离 r，也就是 OP 线段长，再写任意角 θ，记为 P[r, θ]。举个例子，P 点的极坐标是 [2, 30°]。那如果我们把极坐标放到直角坐标下观察，可以知道 P 点的坐标呢，会是向右根号 3，向上 1，也就是 (√3, 1)。那这两者的关系可以通过任意角的三角函数连接起来。在任意角的三角函数里面我们知道 cos 30° 的定义是 r 分之 P 点的 x 坐标，所以 P 点 x 坐标就是 r 乘上 cos 30°，也就是 2 乘二分之根号 3，也就是根号 3。那同样的道理，sin 30° 的任意角定义是 r 分之 P 点 y 坐标，所以 P 点 y 坐标可以写成 r 乘上 sin 30°，也就是 2 乘二分之一，等于 1。那一般而言，P 点的极坐标 [r, θ] 与 P 点的直角坐标 (x, y)，当 r＞0 时可以利用 cos θ = x / r、sin θ = y / r 来做代换。换句话说，也就是 x = r 乘 cos θ、y = r 乘 sin θ。那其中呢，r 是 OP 线段长，也就是 √(x²＋y²)。我们就可以利用这样的关系式，去转换直角坐标与极坐标。</p></div>
+</article>
+
+<article class="speech" id="v0707">
+<h2><a href="transcripts/zh-Hans/0707.txt" type="text/plain">0707　三角形的面积公式</a></h2>
+<section data-part="term_note"><h3>术语与记号</h3>
+<p>三角形的面积等于两边长与其夹角正弦值乘积的一半。</p></section>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>A 在左下，C 在右下，B 在上方。三条边 BC、AC、AB 依次记作 a、b、c。取 AC 为底，从 B 向 AC 作高 h。左侧直角三角形的斜边为 c，故 sin A＝h/c。将 h＝c sin A 代入底乘高的一半，面积等于 bc sin A/2。
+改用 B 或 C 作夹角，同一块面积也等于 ac sin B/2 或 ab sin C/2。每一式都要使用夹住该角的两条边。最后一图 AB＝2、AC＝3、∠A＝60°，面积为 3×2×(√3/2)÷2＝3√3/2。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$h=c\sin A,\quad K=\frac{1}{2}bc\sin A$
+$K=\frac{1}{2}bc\sin A=\frac{1}{2}ac\sin B=\frac{1}{2}ab\sin C,\quad \frac{3\cdot2\sin60^\circ}{2}=\frac{3\sqrt{3}}{2}$</p></section>
+<h3 id="text0707">简体术语稿</h3>
+<div data-part="text"><p>三角形面积公式。三角形 ABC，角 A 的对边是小 a，角 B 的对边是小 b，角 C 的对边是小 c。三角形 ABC 的面积呢，是二分之一底乘以高，也就是二分之一 b 乘高。那我们可以观察高，高会跟底边垂直。利用左侧直角三角形，sin A 可以写成 c 分之高，所以高呢，移项完之后就是 c 乘 sin A。那代入三角形面积公式，二分之一底乘以高，也就是(bc/2) sin A。那这样的结论对于钝角的状况，一样也成立。换句话说，如果以角 A 来看的话，三角形的面积就可以写成(bc/2) sin A。边长为 b 和 c 的两条边夹着角 A，所以可以简单地把它理解为：两边及其夹角，三角形面积就是两边长与夹角正弦值乘积的一半。因此同样的道理，如果是以角 B 的观点，三角形 ABC 的面积呢，就是(ac/2) sin B。那如果是以角 C 的观点，那么三角形 ABC 的面积呢，就会是(ab/2) sin C。所以我们可以得到一个重要的等式：三角形 ABC 的面积呢，可以写成(bc/2) sin A，也可以写成(ac/2) sin B，也可以写成(ab/2) sin C。总的来说呢，两边及其夹角，就是两边长与夹角正弦值乘积的一半。那我们举个例子。三角形 ABC 的角 A 是 60 度，AB 线段长是 2，AC 线段长是 3。那么三角形面积呢，就可以利用两边长与夹角正弦值乘积的一半，写成二分之一 3 乘 2 再乘 sin 60 度，那也就是二分之一乘 3 乘 2 再乘上二分之根号 3，化简完之后呢，就是3√3/2。那我们可以很快地再回顾一次，两边长与夹角正弦值乘积的一半 的本质，就是二分之一底乘以高，只是把高做移项而已。所以这个式子呢，是不太需要死记的，多推导几次，很快地就可以自然地写出来，并且能够活用它。</p></div>
+</article>
+
+<article class="speech" id="v0708">
+<h2><a href="transcripts/zh-Hans/0708.txt" type="text/plain">0708　正弦定理</a></h2>
+<section data-part="term_note"><h3>术语与记号</h3>
+<p>同一三角形内，边长与所对角的正弦成正比。比例常数 2R 是外接圆的直径。</p></section>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>第一图的 A、B、C 依次是 30°、60°、90°，对边长比为 1∶√3∶2。三数同除以 2，恰为 sin 30°、sin 60°、sin 90°。一般三角形的三种面积写法先同乘 2 再同除以 abc，得到 sin A/a＝sin B/b＝sin C/c。取倒数就得到三个相等的比值。
+为求这个比值，取锐角 A，在外接圆上从 B 经圆心 O 延长至 D，连接 CD。∠BAC 与 ∠BDC 对着同一段弧 BC，两角相等。因 BD 是直径，∠BCD＝90°。在 △BCD 中，sin A＝sin∠BDC＝BC/BD＝a/(2R)，R 为外接圆半径。因此 a/sin A＝b/sin B＝c/sin C＝2R。圆内的弦长最多等于直径，正好可以检查比值方向。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$\frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}$
+$\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}=2R$</p></section>
+<h3 id="text0708">简体术语稿</h3>
+<div data-part="text"><p>正弦定理。我们知道大角对大边，那边角的比例关系，是否为单纯的 a 比 b 比 c 等于角 A 比角 B 比角 C 呢？事实上这是错的，我们举一个例子观察。比方说最常见的 30 度、60 度、90 度。a 比 b 比 c 会是 1 比根号 3 比 2。角 A 比角 B 比角 C 是 30 度比 60 度比 90 度，也就是 1 比 2 比 3，两者并不相等。那如果我们把 1 比根号 3 比 2 同除以 2 的话，会得到二分之一比二分之根号三比一，就会很神奇地等于 sin 30 度比 sin 60 度比 sin 90 度。这会是一个巧合吗？我们可以利用三角形面积公式来观察。三角形 ABC 面积等于二分之一 bc sin A，等于二分之一 ac sin B，等于二分之一 ab sin C。接着我们可以整理这个等式。接下来的式子就不是三角形 ABC 的面积，而是这个等式的后续整理。先同乘以 2，得到 bc sin A 等于 ac sin B 等于 ab sin C。再同除以 abc 让式子更简洁，sin A/a＝sin B/b＝sin C/c。分别取倒数后，三个比值仍然相等，a/sin A＝b/sin B＝c/sin C。这里取倒数的理由，是因为这个比值有非常特别的意义，它会等于外接圆的直径。那我们可以用图形来说明。三角形 ABC 至少有两个锐角，不失一般性，假设角 A 是锐角，画出三角形 ABC 的外接圆。我们尝试画通过 B 点的直径 BD，并且连接 CD。因为∠BAC 与 ∠BDC 是同一段劣弧 BC 所对的圆周角，所以角 A 等于角 D。而且因为 BD 线段是直径，所以角 BCD 会是 90 度，三角形 BCD 会是直角三角形。那么 sin A 就会等于 sin D，就会等于斜边分之对边，BD 线段长分之 BC 线段长，也就是 2R 分之 a。其中 R 呢就是外接圆的半径。因此我们通过这个等式可以知道，a/sin A＝b/sin B＝c/sin C 等于 2R。那 a 比 b 比 c，就会是 sin A 比 sin B 比 sin C。那么有时候在考试的时候，怕会忘记谁写分子、谁写分母，可以利用 0 ＜ sin A ≤ 1，所以 a 除以 sin A，所得的商不小于 a，等号在 A＝90° 时成立。那外接圆的直径一定会 ≥ 三角形 ABC 的边长，所以用这种方式判断，就会知道 sin A 要写在分母，边长 a 要写在分子，就不会写颠倒。</p></div>
+</article>
+
+<article class="speech" id="v0709">
+<h2><a href="transcripts/zh-Hans/0709.txt" type="text/plain">0709　余弦定理</a></h2>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>图中 A、D、C 由左到右在同一条底边上，BD 垂直于 AC。设 AB＝c、AC＝b、BC＝a。由左侧 △ABD 得 BD＝c sin A、AD＝c cos A，所以 CD＝b−c cos A。右侧 △BCD 给出 a²＝(c sin A)²＋(b−c cos A)²。展开后用 sin²A＋cos²A＝1 合并，得到 a²＝b²＋c²−2bc cos A。
+当 A 是钝角，垂足移到 A 左侧，c cos A 是负的水平位移，b−c cos A 因此比 b 大。若改成 C 为钝角，D 会在 C 右方，CD＝c cos A−b。两种位置都可用 CD＝|b−c cos A| 表示，平方后结果相同。当 A 是直角，cos A＝0，式子回到勾股定理。已知三边时可移项求 cos A＝(b²＋c²−a²)/(2bc)。将字母轮换就能求另两角的余弦。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$a^2=(c\sin A)^2+(b-c\cos A)^2=b^2+c^2-2bc\cos A$
+$CD=|b-c\cos A|,\quad \cos A=\frac{b^2+c^2-a^2}{2bc}$</p></section>
+<h3 id="text0709">简体术语稿</h3>
+<div data-part="text"><p>余弦定理。我们知道两边及其夹角，求三角形 ABC 面积，是两边长与夹角正弦值乘积的一半。对于三角形 ABC，以角 A 来说，面积可以写成二分之一底乘以高，在左侧直角三角形中，利用 sin A 等于 c 分之高，所以高可以写成 c 乘 sin A，代入三角形 ABC 的面积呢，就会等于二分之一 bc sin A。那么如果我们在两边及其夹角这个前提下，想要求出第三边 BC 长呢？我们可以利用右边的直角三角形。高可以写成 c 乘 sin A。那我们观察另一条直角边 CD 的长度，它也就是 AC 线段长减 AD 线段长。又 cos A 呢，它是 c 分之 AD，所以 AD 线段长可以写成 c 乘 cos A。那代入之后呢，就会得到 CD 线段长，也就是 b 减 c 乘 cos A。接着我们就可以利用勾股定理，斜边平方会等于两条直角边平方和，a²＝(c sin A)²＋(b−c cos A)²。展开之后可以得到 a²等于 c²乘 sin²A，加 b²，减 2bc cos A，加 c²乘 cos²A。接着我们把 c²提出来，会得到 a²等于 c²乘上括号的 sin²A加 cos²A，加 b²减 2bc cos A。那通过平方关系，sin²A加 cos²A是 1，因此我们就得到 a²等于 c²加 b²减 2bc cos A。那我们调整一下顺序，a²等于 b²加 c²减 2bc cos A。如果角 A 是钝角的话，用相同的方法，可以推得一样的等式。那如果角 A 是直角的话，利用勾股定理，斜边平方会等于两条直角边平方和，a²等于 b²加 c²。那也就是 a²等于 b²加 c²减 2bc cos 90 度。cos 90 度本身为 0，所以这个格式呢是符合余弦定理的格式的。这个式子我们可以通过角 A 等于 90 度的例子辅助记忆，前半段就是勾股定理的格式，a²等于 b²加 c²，那我们多一个尾巴的调整项，应对角 A 的变化，减 2bc cos A。所以结论来说，三角形 ABC，两边及其夹角，利用余弦定理可以求出第三边。a²等于 b²加 c²减 2bc cos A；b²等于 a²加 c²减 2ac cos B；c²等于 a²加 b²减 2ab cos C。那么这个式子呢可以通过移项，求出 cos A 等于 (b²＋c²−a²)/(2bc)。这个式子不需要硬背，它只是移项而已。同样的道理也可以依此类推求出 cos B 跟 cos C。换句话说，如果我们知道三角形的三边长，可以利用余弦定理求出任意角的余弦值。</p></div>
+</article>
+
+<article class="speech" id="v0710">
+<h2><a href="transcripts/zh-Hans/0710.txt" type="text/plain">0710　海伦公式（海伦–秦九韶公式）</a></h2>
+<section data-part="term_note"><h3>术语与记号</h3>
+<p>海伦公式又称海伦–秦九韶公式。设三角形三边为 a、b、c，半周长 s＝(a＋b＋c)/2，则面积为 √[s(s−a)(s−b)(s−c)]。</p></section>
+<section data-part="visual_note"><h3>画面补充</h3>
+<p>△ABC 的三边 BC＝a、AC＝b、AB＝c，面积记作 K。由于内角 A 的正弦为正，K＝(bc/2)√(1−cos²A)。代入 cos A＝(b²＋c²−a²)/(2bc)，可写成 16K²＝[(b＋c)²−a²][a²−(b−c)²]。
+两个平方差分解后，四个因子依次为 a＋b＋c、b＋c−a、a＋b−c、a＋c−b。各除以 2 就把左边的 16 消去。令半周长 s＝(a＋b＋c)/2，四个因子变为 s、s−a、s−c、s−b，故 K＝√[s(s−a)(s−b)(s−c)]。
+例图底边 AC＝17，左边 AB＝9，右边 BC＝10。用余弦定理得 cos A＝15/17，故 sin A＝8/17，面积为 17×9×(8/17)÷2＝36。直接用三边算，s＝18，K＝√(18×8×1×9)＝36，两法相同。</p></section>
+<section data-part="key_formulas"><h3>关键公式（编辑整理）</h3>
+<p>$K=\frac{bc}{2}\sqrt{1-\cos^2 A},\quad 16K^2=[(b+c)^2-a^2][a^2-(b-c)^2]$
+$s=\frac{a+b+c}{2},\quad K=\sqrt{s(s-a)(s-b)(s-c)}$
+$s=18,\quad K=\sqrt{18\cdot8\cdot1\cdot9}=36$</p></section>
+<h3 id="text0710">简体术语稿</h3>
+<div data-part="text"><p>海伦公式。如果今天三角形 ABC 给了三边长，那我们通过余弦定理，移项整理就可以求出任意一角的余弦值。举个例子，cos A 可以写成 (b²＋c²−a²)/(2bc)。那有了 cos A 之后，利用平方关系，或者是任意角的三角函数，都可以进一步算出 sin A。我们把这个想法符号化呈现。三角形 ABC 的面积呢是二分之一 bc sin A，会等于(bc/2)√(1−cos²A)。那利用 平方差公式 (α＋β)(α−β)＝α²−β²，这个式子可以写成(bc/2)√[(1＋cos A)(1−cos A)]。那因为 cos A 的分母带有 2bc，所以我们把根号外头的二分之一 bc 移到根号里面，就有机会做进一步的化简。因此会得到√[(b²c²/4)(1＋cos A)(1−cos A)]。接着我们把b²c²/4 分解成 (bc/2)×(bc/2)，分别与两个括号相乘。整个式子呢就可以写成√[(bc/2＋(bc/2)cos A)(bc/2−(bc/2)cos A)]。cos A 等于 (b²＋c²−a²)/(2bc)，代入上式。通分整理之后会得到√{[(2bc＋b²＋c²−a²)/4]×[(2bc−b²−c²＋a²)/4]}。通过完全平方公式以及平方差公式，我们进一步可以整理成√{[(b＋c)²−a²][a²−(b−c)²]/16}。进一步化简可以写成√{[(a＋b＋c)/2][(b＋c−a)/2][(a＋b−c)/2][(a＋c−b)/2]}。那我们可以令 s 等于(a＋b＋c)/2 来压缩上式。整个式子呢就可以很简洁地被写成 √[s(s−a)(s−b)(s−c)]。我们就把这个式子称为海伦公式。举个例子，三角形 ABC 的三边 AB、BC、AC 分别长 9、10 和 17。不背公式的话，就利用余弦，算出 cos A 是 17 分之 15。然后代换成正弦，sin A 是 17 分之 8。利用三角形面积公式K＝(bc/2) sin A，可以得到面积会是二分之一乘 17 乘 9 再乘 17 分之 8 等于 36。那如果熟悉海伦公式的话，s 就是(a＋b＋c)/2，也就是 18。代入公式，√[18×(18−10)×(18−17)×(18−9)]，会得到 36，会比较快。</p></div>
+</article></main></body></html>

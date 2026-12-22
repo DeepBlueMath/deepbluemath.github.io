@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 300" fill="none">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse" x="24" y="5">
+      <path d="M30 0H0V30" stroke="#9cdaff" stroke-width="1" opacity=".34"/>
+    </pattern>
+    <pattern id="screen" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(20)">
+      <circle cx="3.5" cy="3.5" r="1.45" fill="#f08020"/>
+    </pattern>
+    <linearGradient id="edges">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".24" stop-color="white"/>
+      <stop offset=".84" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="density" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset=".18" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="fade"><path d="M0 0H656V300H0z" fill="url(#edges)"/></mask>
+    <mask id="dots"><circle cx="326" cy="145" r="120" fill="url(#density)"/></mask>
+  </defs>
+  <g mask="url(#fade)">
+    <path fill="url(#grid)" d="M0 0H656V300H0z"/>
+    <g stroke="#8bd9ff" opacity=".78" stroke-width="1.25">
+      <path d="M174 308V17m-5 8 5-8 5 8M26 215H570m-8-5 8 5-8 5"/>
+      <path d="M204 211v8m60-8v8m60-8v8m60-8v8m60-8v8m60-8v8M170 155h8m-8-60h8m-8-60h8"/>
+    </g>
+    <path d="M20 299 600-4" stroke="#72ccff" stroke-width="1.6" stroke-dasharray="6 7" opacity=".56"/>
+    <circle cx="326" cy="145" r="120" fill="#ffdc55"/>
+    <circle cx="326" cy="145" r="120" fill="url(#screen)" mask="url(#dots)"/>
+    <path d="M115 303 530 -8" stroke="#f6fbff" stroke-width="2.4"/>
+    <path d="M230 217 422 73" stroke="#052851" stroke-width="2.6"/>
+    <path d="M326 145 398 241" stroke="#072d55" stroke-width="1.9" stroke-dasharray="6 5"/>
+    <path d="M398 241l-9-12 12-9 9 12" stroke="#062b50" stroke-width="2"/>
+    <path d="M307 309 661 43.75" stroke="#ffdf62" stroke-width="3.3"/>
+  </g>
+  <g fill="#062b50" font-family="Georgia,serif" font-size="20" font-weight="700" font-style="italic">
+    <text x="296" y="136">M</text>
+    <circle cx="326" cy="145" r="5.5"/>
+    <g fill="#fffdf1" stroke="#052851" stroke-width="3.4">
+      <circle cx="230" cy="217" r="6.1"/><circle cx="422" cy="73" r="6.1"/><circle cx="398" cy="241" r="7.5"/>
+    </g>
+    <g fill="#fffdf1"><text x="193" y="204">A</text><text x="447" y="92">B</text><text x="404" y="269">P</text></g>
+    <g fill="#beeaff" font-size="17"><text x="146" y="30">y</text><text x="552" y="202">x</text><text x="152" y="238">O</text></g>
+  </g>
+</svg>
